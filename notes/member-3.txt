@@ -1,0 +1,1 @@
+Updated communication Range to 1000 m
