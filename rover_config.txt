@@ -3,7 +3,7 @@ Maximum Speed: 5 km/h
 Communication Range: 500 m
 Navigation Mode: Autonomous
 Camera Resolution: 720p
-Battery Capacity: 6000 mAh
+Battery Capacity: 12000 mAh
 Wheel Diameter: 250 mm
 Sensor Mode: Basic
 Telemetry Interval: 5 seconds

@@ -1,0 +1,3 @@
+Member 6 - Battery Update
+Updated rover battery capacity from 6000 mAh to 12000 mAh
+Branch: battery-update
