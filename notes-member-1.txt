@@ -1,0 +1,6 @@
+Member 1 - Navigation Update
+
+Updated the Mars Rover navigation mode
+from Manual to Autonomous.
+
+Branch: navigation-update
